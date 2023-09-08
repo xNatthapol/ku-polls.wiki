@@ -19,4 +19,4 @@ A workable web app that displays poll questions and allows visitors to select a 
 
 ## Tasks
 
-All tasks were recorded on the
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/xNatthapol/projects/1/views/2).
