@@ -1,6 +1,6 @@
 ## Goal
 
-The objective of this iteration is to add an end date to polls, improve the navigation and page layout, and add some useful methods so that views can query a poll using methods instead of testing attributes directly. Another objective is to externalize data for security and portability.
+Add an end date to polls, improve the navigation and page layout, add some useful methods so that views can query a poll using methods instead of testing attributes directly, and externalize data for security and portability.
 
 ## Features
 
