@@ -8,6 +8,9 @@ Improve the navigation and page layout, add an end date to polls, add some usefu
 2. With unit tests, the question contains methods for is_published and can_vote.
 3. The visitor can return to the polls list screen or view the results without voting from any page.
 4. Visitors can navigate directly to the poll results page using the poll index.
+5. Improve the appearance of the voting results page.
+6. Visitors who enter the URL of an unpublished poll will be sent to the poll list page.
+7. If a visitor navigates to the wrong page, an error message shows on the index page.
 
 ## Milestone
 
