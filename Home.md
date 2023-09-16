@@ -1,4 +1,4 @@
-## KU Polls Project documents.
+### KU Polls Project documents.
 
 * [[Vision Statement]]
 * [[Requirements]]
