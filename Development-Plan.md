@@ -29,10 +29,13 @@ At the start of each iteration, the project pland and project requirements are r
 |           | When a user submits a vote, they receive visual confirmation of their vote, such as a message on the next page they are shown. |
 |           | A visitor can login and logout. |
 |           | The "Login" and "Logout" links will show up similarly on all web pages, in the same place for easy access. |
-|     4     | Create data fixtures for initial users and polls data. |
-|           | Write installation instructions for the application. |
-|           | Add “How to Run” instructions that include using the virtual env. |
-|           | Review and cleanup all code. |
+|     4     | Displays all published polls sorted by date from newest to oldest. |
+|           | Create data fixtures. |
+|           | Create a Markdown file `Installation.md` containing instructions for how to install and configure the app. |
+|           | Add "How to Run" instructions in `README.md` that include using the virtual environment. |
+|           | Code cleanup by using flake8. |
+|           | Resolve and close all issues, including peer review. |
+|           | Create a Release and Tag on GitHub. |
 
 ## Milestones
 
@@ -44,6 +47,10 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Visitors can navigate easily. They can go back to the poll list screen or view the results without voting from any page. |
 |     3     | Visitors can login and logout. |
 |           | During the voting period, only logged-in visitors can vote once per poll. |
+|     4     | All published polls are displayed sorted by date, from newest to oldest. |
+|           | `Installation.md` contains instructions for how to install and configure the app. |
+|           | "How to Run" instructions are added to the `README.md`. |
+|           | Code cleanup. |
 
 ## Technology and Tools
 - Python programming language to implement the application.
